@@ -1,3 +1,14 @@
+2.0.0 2026-12-11
+  - File names follow TemplateFlow 2.0 (BIDS 1.11.0): 18 files renamed. .renames.tsv
+    lists the former names, which the TemplateFlow client serves, with a warning,
+    until its version 27.0.
+  - template_description.json: res blocks follow the file names and the image headers;
+    BIDSVersion 1.11.0, TemplateFlowVersion 2.0.0.
+  - Licenses: License LicenseRef-HCPpipelines (was 'See LICENSE file'); LICENSE holds
+    the text of LicenseRef-HCPpipelines.
+  - template_description.json: Authors, ReferencesAndLinks corrected.
+  - New files: LICENSE, README.md.
+
 ## Fri Dec 11 00:00:00 2026 - medial-wall masks as label files
 The six medial-wall masks (desc-nomedialwall, 32k, 59k and 164k vertices per hemisphere) are
 stored as GIFTI label files: Intent NIFTI_INTENT_LABEL and DataType NIFTI_TYPE_INT32, as the

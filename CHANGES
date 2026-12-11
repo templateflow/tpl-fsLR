@@ -1,3 +1,13 @@
+## Fri Dec 11 00:00:00 2026 - medial-wall masks as label files
+The six medial-wall masks (desc-nomedialwall, 32k, 59k and 164k vertices per hemisphere) are
+stored as GIFTI label files: Intent NIFTI_INTENT_LABEL and DataType NIFTI_TYPE_INT32, as the
+GIFTI 1.0 format sets for label files (section 13.3), with 1 on the cortex and 0 on the medial
+wall (scripts/mask_to_label.py). They held HCPpipelines' atlasroi files as they are: float32
+arrays of 1.0 and -0.0 (Intent NIFTI_INTENT_NONE at 32k and 164k, NIFTI_INTENT_NORMAL at 59k)
+under a label table with the single entry 0 "???". The label table is now 0 "medial wall"
+(transparent) and 1 "cortex" (white). The vertices of each mask and the metadata of the files
+are the same.
+
 1.0.2 2020-03-10
  - Renamed "midthickness" files to convey files as vertex-area averages.
  - Moved pure "fsaverage" files to separate template "tpl-fsaverage"
